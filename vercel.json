@@ -2,15 +2,15 @@
   "rewrites": [
     {
       "source": "/wc-api/:path*",
-      "destination": "https://your-wordpress-domain.com*"
+      "destination": "https://your-wordpress-domain.com/wp-json/wc/store/v1/:path*"
     },
     {
       "source": "/ud-api/:path*",
-      "destination": "https://your-wordpress-domain.com*"
+      "destination": "https://your-wordpress-domain.com/wp-json/ud/v1/:path*"
     },
     {
       "source": "/wp-api/:path*",
-      "destination": "https://your-wordpress-domain.com*"
+      "destination": "https://your-wordpress-domain.com/wp-json/wp/v2/:path*"
     },
     {
       "source": "/(.*)",
