@@ -1,0 +1,88 @@
+.promotional-banner {
+    width: 100%;
+    min-height: 350px;
+    padding: 60px 7%;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    position: relative;
+    color: #fff;
+    overflow: hidden;
+}
+
+.promotional-banner::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg,
+            rgba(0, 35, 20, 0.85),
+            rgba(0, 35, 20, 0.35),
+            transparent);
+}
+
+.promotional-banner-content {
+    position: relative;
+    z-index: 1;
+    max-width: 600px;
+}
+.promotional-banner-label {
+    display: inline-block;
+    margin-bottom: 14px;
+    padding: 6px 12px;
+    background: #f28c28;
+    color: #fff;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.promotional-banner-content h2 {
+    margin: 0 0 14px;
+    font-size: 32px;
+    line-height: 1.25;
+    font-weight: 700;
+}
+
+.promotional-banner-content p {
+    margin: 0 0 24px;
+    color: #e8f0e9;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.promotional-banner-content button {
+    border: none;
+    padding: 12px 25px;
+    background: #f28c28;
+    color: #fff;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.promotional-banner-content button:hover {
+    background: #e47712;
+}
+
+@media (max-width: 600px) {
+    .promotional-banner {
+        margin: 30px 4%;
+        padding: 35px 22px;
+    }
+
+    .promotional-banner-content h2 {
+        font-size: 24px;
+    }
+
+    .promotional-banner-content p {
+        font-size: 14px;
+    }
+}

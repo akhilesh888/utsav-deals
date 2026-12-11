@@ -1,0 +1,75 @@
+/* ================================
+   LEGAL PAGES - PRIVACY POLICY
+================================ */
+
+.legal-page {
+    width: 100%;
+    padding: 45px 20px 60px;
+    background: #ffffff;
+    color: #333333;
+}
+
+.legal-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    line-height: 1.75;
+}
+
+.legal-container h1 {
+    margin-bottom: 8px;
+    color: #222222;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.legal-updated {
+    margin-bottom: 28px;
+    color: #777777;
+    font-size: 14px;
+}
+
+.legal-container p {
+    margin-bottom: 18px;
+    font-size: 15px;
+}
+
+.legal-container h2 {
+    margin-top: 30px;
+    margin-bottom: 12px;
+    color: #252525;
+    font-size: 20px;
+    font-weight: 650;
+}
+
+.legal-container ul {
+    margin: 0 0 22px 22px;
+    padding-left: 12px;
+}
+
+.legal-container li {
+    margin-bottom: 8px;
+    padding-left: 4px;
+    font-size: 15px;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 600px) {
+    .legal-page {
+        padding: 30px 16px 45px;
+    }
+
+    .legal-container h1 {
+        font-size: 26px;
+    }
+
+    .legal-container h2 {
+        font-size: 18px;
+        margin-top: 24px;
+    }
+
+    .legal-container p,
+    .legal-container li {
+        font-size: 14px;
+    }
+}

@@ -1,0 +1,50 @@
+.global-loading-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.55);
+    backdrop-filter: blur(3px);
+}
+
+.global-loading-modal {
+    width: 100%;
+    max-width: 420px;
+    padding: 35px 28px;
+    border-radius: 16px;
+    background: #ffffff;
+    text-align: center;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.2);
+}
+
+.global-loading-modal h2 {
+    margin: 18px 0 10px;
+    color: #222222;
+    font-size: 23px;
+}
+
+.global-loading-modal p {
+    margin: 0;
+    color: #666666;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.global-loading-spinner {
+    width: 52px;
+    height: 52px;
+    margin: 0 auto;
+    border: 5px solid #e8edf2;
+    border-top-color: #2878d0;
+    border-radius: 50%;
+    animation: globalLoadingSpin 0.8s linear infinite;
+}
+
+@keyframes globalLoadingSpin {
+    to {
+        transform: rotate(360deg);
+    }
+}

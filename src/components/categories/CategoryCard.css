@@ -1,0 +1,467 @@
+/* =================================
+   CIRCULAR CATEGORY - STYLE C
+================================= */
+
+.category-card-circle {
+    padding: 18px 10px;
+    gap: 12px;
+    background: #ffffff;
+    border: 1px solid #f0f2ed;
+    border-radius: 18px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+    transition:
+        transform 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.category-card-circle:hover {
+    transform: translateY(-4px);
+    background: #ffffff;
+    border-color: #ffd9a8;
+    box-shadow: 0 9px 22px rgba(242, 140, 24, 0.13);
+}
+
+/* Circular Image */
+.category-card-circle .category-card-image-wrapper {
+    width: 112px;
+    height: 112px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    overflow: hidden;
+    background: #e4f3d8;
+    border: 4px solid #d2ebc2;
+    transition:
+        background 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.category-card-circle .category-card-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.category-card-circle .category-image-placeholder {
+    border-radius: 50%;
+    background: #e4f3d8;
+}
+
+/* Circle Hover */
+.category-card-circle:hover .category-card-image-wrapper {
+    background: #ffebd0;
+    border-color: #f6bd68;
+    box-shadow: 0 0 0 3px rgba(242, 140, 24, 0.12);
+}
+
+/* Category Name - Normal */
+.category-card-circle .category-card-name {
+    display: inline-block;
+    padding: 7px 20px;
+    border-radius: 30px;
+    background: #075c25;
+    color: #ffffff;
+    font-family: "Manrope", sans-serif;
+    font-size: 14px;
+    font-weight: 650;
+    letter-spacing: 0.1px;
+   
+   
+    transition:
+        background 0.25s ease,
+        color 0.25s ease;
+
+
+
+        
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            max-width: 100%;
+            min-height: 34px;
+            
+            box-sizing: border-box;
+            white-space: normal;
+            overflow-wrap: anywhere;
+            text-align: center;
+            line-height: 1.25;
+}
+
+/* Category Name - Hover */
+.category-card-circle:hover .category-card-name {
+    background: #ffdda5;
+    color: #a84d08;
+}
+
+/* Responsive */
+@media (max-width: 650px) {
+    .category-card-circle {
+        padding: 12px 5px;
+        gap: 9px;
+    }
+
+    .category-card-circle .category-card-image-wrapper {
+        width: 85px;
+        height: 85px;
+    }
+
+    .category-card-circle .category-card-name {
+        padding: 6px 14px;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 380px) {
+    .category-card-circle .category-card-image-wrapper {
+        width: 76px;
+        height: 76px;
+    }
+}
+
+/* =================================
+   DEFAULT CATEGORY - STYLE 1
+================================= */
+
+.category-card-default {
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    align-self: start;
+    padding: 12px;
+    gap: 12px;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background: #ffffff;
+    border: 1px solid #e8eee8;
+    border-radius: 14px;
+
+    box-shadow: 0 3px 12px rgba(24, 65, 38, 0.05);
+
+    transition:
+        transform 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+/* Hover Effect */
+.category-card-default:hover {
+    transform: translateY(-4px);
+    border-color: #a8c9a9;
+    box-shadow: 0 8px 20px rgba(24, 100, 48, 0.11);
+}
+
+/* Category Image Area */
+.category-card-default .category-card-image-wrapper {
+    width: 100%;
+    height: 115px;
+    min-height: 115px;
+    max-height: 115px;
+    flex: 0 0 115px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+    box-sizing: border-box;
+
+    background: #f3f7f1;
+    border-radius: 10px;
+}
+
+/* Category Image */
+.category-card-default .category-card-image {
+    width: 100%;
+    height: 100%;
+    max-height: 100%;
+    display: block;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.category-card-default:hover .category-card-image {
+    transform: scale(1.06);
+}
+
+/* Image Placeholder */
+.category-card-default .category-image-placeholder {
+    width: 100%;
+    height: 100%;
+    background: #edf5e9;
+    color: #176332;
+}
+
+/* Category Name */
+.category-card-default .category-card-name {
+    color: #294334;
+    font-family: "Manrope", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.4;
+    text-align: center;
+}
+
+/* Mobile */
+@media (max-width: 650px) {
+    .category-card-default {
+        padding: 8px;
+        gap: 9px;
+    }
+
+    .category-card-default .category-card-image-wrapper {
+        height: 85px;
+        min-height: 85px;
+        max-height: 85px;
+        flex-basis: 85px;
+    }
+
+    .category-card-default .category-card-name {
+        font-size: 12px;
+    }
+}
+
+/* ==========================================
+   PRODUCTS LISTING CATEGORY CARD
+   UTSAVDEALS BRAND DESIGN
+========================================== */
+
+.category-card-product-listing {
+    position: relative;
+    isolation: isolate;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    width: 100%;
+    height: 235px;
+    min-width: 0;
+
+    padding: 19px 15px 0;
+    overflow: hidden;
+    box-sizing: border-box;
+
+    background: #edf4e8;
+    border: 1px solid #e1ead9;
+    border-radius: 14px;
+
+    text-align: left;
+    cursor: pointer;
+
+    box-shadow: 0 3px 12px rgba(24, 65, 38, 0.035);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+/* Alternating card backgrounds */
+
+.category-section-product-listing .category-card-product-listing:nth-child(even) {
+    background: #fff0df;
+    border-color: #f5e3ce;
+}
+
+.category-section-product-listing .category-card-product-listing:nth-child(3n) {
+    background: #f1f3e7;
+    border-color: #e7eadb;
+}
+
+/* Card content */
+
+.category-card-product-listing .category-card-content {
+    position: relative;
+    z-index: 2;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    width: 100%;
+    gap: 7px;
+}
+
+/* Category title */
+
+.category-card-product-listing .category-card-name {
+    display: block;
+    padding: 0;
+
+    background: transparent;
+    color: #075c25;
+
+    font-family: "Manrope", sans-serif;
+    font-size: 12px;
+    font-weight: 800;
+    line-height: 1.35;
+    letter-spacing: 0.4px;
+    text-transform: uppercase;
+    white-space: normal;
+}
+
+/* Description */
+
+.category-card-product-listing .category-card-description {
+    display: block;
+    max-width: 155px;
+
+    color: #657263;
+    font-family: "Manrope", sans-serif;
+    font-size: 10px;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+/* Shop link */
+
+.category-card-product-listing .category-card-shop-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+
+    margin-top: 3px;
+
+    color: #075c25;
+    font-family: "Manrope", sans-serif;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+.category-card-product-listing .category-card-shop-link span {
+    color: #f28c18;
+    font-size: 16px;
+
+    transition: transform 0.25s ease;
+}
+
+/* Product image area */
+
+.category-card-product-listing .category-card-image-wrapper {
+    position: absolute;
+    z-index: 1;
+
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    width: 100%;
+    height: 48%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+
+    background: transparent;
+    border-radius: 0;
+}
+
+/* Product image */
+
+.category-card-product-listing .category-card-image {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform 0.4s ease;
+}
+
+/* Image placeholder */
+
+.category-card-product-listing .category-image-placeholder {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+    height: 100%;
+
+    background: transparent;
+    color: #176b3b;
+
+    font-size: 40px;
+    font-weight: 800;
+}
+
+/* Hover */
+
+.category-card-product-listing:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 22px rgba(7, 92, 37, 0.10);
+}
+
+.category-card-product-listing:hover .category-card-image {
+    transform: scale(1.06);
+}
+
+.category-card-product-listing:hover .category-card-shop-link span {
+    transform: translateX(4px);
+}
+
+/* Selected category */
+
+.category-card-product-listing.category-card-selected {
+    border-color: #176b3b;
+    box-shadow: 0 0 0 2px rgba(23, 107, 59, 0.15);
+}
+
+/* Tablet */
+
+@media (max-width: 1000px) {
+    .category-card-product-listing {
+        height: 220px;
+        padding: 16px 13px 0;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 650px) {
+    .category-card-product-listing {
+        height: 205px;
+        padding: 14px 12px 0;
+        border-radius: 12px;
+    }
+
+    .category-card-product-listing .category-card-name {
+        font-size: 11px;
+    }
+
+    .category-card-product-listing .category-card-description {
+        font-size: 9px;
+        max-width: 135px;
+    }
+
+    .category-card-product-listing .category-card-image-wrapper {
+        height: 46%;
+    }
+}
+/* Homepage Circular Categories Only */
+.category-card-circle {
+    align-items: center;
+    gap: 18px;
+}
+
+.category-card-circle .category-card-image-wrapper {
+    margin-inline: auto;
+}
+
+@media (max-width: 650px) {
+    .category-card-circle {
+        gap: 13px;
+    }
+}
+.category-card-circle .category-card-name{margin-top: 8px;}

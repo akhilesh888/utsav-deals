@@ -1,0 +1,197 @@
+/* =====================================
+   UTSAVDEALS CUSTOMER REGISTRATION
+===================================== */
+
+.customer-register-page {
+    min-height: 65vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 45px 20px;
+    background: #fff8f1;
+}
+
+.customer-register-card {
+    width: 100%;
+    max-width: 470px;
+    padding: 35px 36px;
+    background: #ffffff;
+    border: 1px solid #f0e6dc;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(70, 45, 25, 0.07);
+}
+
+.customer-register-icon {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff0e4;
+    border-radius: 50%;
+}
+
+.customer-register-icon svg {
+    width: 30px;
+    height: 30px;
+    fill: none;
+    stroke: #e87522;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.customer-register-card h1 {
+    margin: 0;
+    color: #292929;
+    font-size: 27px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.customer-register-subtitle {
+    margin: 8px 0 25px;
+    color: #777777;
+    font-size: 13px;
+    text-align: center;
+}
+
+.customer-register-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.customer-register-field {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.customer-register-field label {
+    color: #333333;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.customer-register-field input {
+    width: 100%;
+    height: 46px;
+    padding: 0 14px;
+    border: 1px solid #dedede;
+    border-radius: 8px;
+    outline: none;
+    background: #ffffff;
+    color: #292929;
+    font-size: 14px;
+    box-sizing: border-box;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.customer-register-field input:focus {
+    border-color: #e87522;
+    box-shadow: 0 0 0 3px rgba(232, 117, 34, 0.12);
+}
+
+.customer-register-field input::placeholder {
+    color: #aaaaaa;
+}
+
+.customer-register-password-wrapper {
+    position: relative;
+}
+
+.customer-register-password-wrapper input {
+    padding-right: 65px;
+}
+
+.customer-register-password-toggle {
+    position: absolute;
+    top: 50%;
+    right: 13px;
+    transform: translateY(-50%);
+    padding: 5px;
+    border: none;
+    background: transparent;
+    color: #e87522;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.customer-register-error {
+    margin: 0;
+    padding: 11px 12px;
+    border: 1px solid #f3caca;
+    border-radius: 7px;
+    background: #fff3f3;
+    color: #c62828;
+    font-size: 13px;
+}
+
+.customer-register-submit {
+    width: 100%;
+    height: 48px;
+    margin-top: 3px;
+    border: none;
+    border-radius: 8px;
+    background: #e87522;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.customer-register-submit:hover:not(:disabled) {
+    background: #d96312;
+    transform: translateY(-1px);
+}
+
+.customer-register-submit:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.customer-register-footer {
+    margin-top: 23px;
+    padding-top: 18px;
+    border-top: 1px solid #eeeeee;
+    text-align: center;
+}
+
+.customer-register-footer p {
+    margin: 0 0 7px;
+    color: #777777;
+    font-size: 13px;
+}
+
+.customer-register-footer a {
+    color: #e87522;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.customer-register-footer a:hover {
+    text-decoration: underline;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 480px) {
+    .customer-register-page {
+        min-height: 60vh;
+        padding: 28px 15px;
+    }
+
+    .customer-register-card {
+        padding: 28px 22px;
+        border-radius: 14px;
+    }
+
+    .customer-register-card h1 {
+        font-size: 24px;
+    }
+}

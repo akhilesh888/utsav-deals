@@ -1,0 +1,77 @@
+/* =====================================
+   UTSAVDEALS REUSABLE NOTIFICATION
+===================================== */
+
+.ud-notification {
+    position: fixed;
+    top: 90px;
+    right: 24px;
+    z-index: 2000;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 14px 20px;
+    max-width: calc(100vw - 32px);
+
+    background: #ffffff;
+    color: #263238;
+
+    border: 1px solid #eee8e2;
+    border-radius: 10px;
+
+    box-shadow: 0 5px 20px rgba(38, 50, 56, 0.12);
+
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.ud-notification-info {
+    border-left: 3px solid #607d8b;
+}
+
+.ud-notification-success {
+    border-left: 3px solid #2e7d32;
+}
+
+.ud-notification-error {
+    border-left: 3px solid #d32f2f;
+}
+
+.ud-notification-warning {
+    border-left: 3px solid #ed6c02;
+}
+
+/* Loading spinner */
+
+.ud-notification-spinner {
+    width: 17px;
+    height: 17px;
+    flex-shrink: 0;
+
+    border: 2px solid #e0e0e0;
+    border-top-color: #b76e32;
+    border-radius: 50%;
+
+    animation: ud-notification-spin 0.7s linear infinite;
+}
+
+@keyframes ud-notification-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Mobile responsive */
+
+@media (max-width: 600px) {
+    .ud-notification {
+        top: 76px;
+        right: 12px;
+        left: 12px;
+        max-width: none;
+        padding: 12px 16px;
+        font-size: 13px;
+    }
+}

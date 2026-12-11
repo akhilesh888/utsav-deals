@@ -1,0 +1,399 @@
+.todays-deals-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+}
+
+@media (max-width: 900px) {
+    .todays-deals-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .todays-deals-grid {
+        grid-template-columns: repeat(1, minmax(0, 1fr));
+        gap: 10px;
+    }
+}
+/* =========================================
+   HURRY DEALS - HEADING & COUNTDOWN
+========================================= */
+
+.hurry-deals-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    width: 100%;
+    margin: 10px 0 24px;
+    padding: 20px 24px;
+
+    box-sizing: border-box;
+    background: #ffffff;
+    border: 1px solid #eee9e3;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(38, 50, 56, 0.045);
+}
+
+.hurry-deals-intro {
+    min-width: 0;
+}
+
+.hurry-deals-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.hurry-alarm-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    width: 42px;
+    height: 42px;
+
+    color: #e87922;
+    background: #fff2e7;
+    border-radius: 10px;
+}
+
+.hurry-alarm-icon svg {
+    width: 27px;
+    height: 27px;
+}
+
+.hurry-deals-title h1 {
+    margin: 0;
+    color: #176b38;
+    font-size: 25px;
+    font-weight: 750;
+    line-height: 1.25;
+}
+
+.hurry-deals-intro p {
+    margin: 7px 0 0 54px;
+    color: #727b76;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* Countdown */
+
+.hurry-countdown {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    flex-shrink: 0;
+}
+
+.countdown-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    width: 67px;
+    min-height: 65px;
+    padding: 7px 5px;
+
+    box-sizing: border-box;
+    background: #08652f;
+    border-radius: 9px;
+}
+
+.countdown-number {
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: 750;
+    line-height: 1.2;
+    font-variant-numeric: tabular-nums;
+}
+
+.countdown-label {
+    margin-top: 4px;
+    color: #e5f3e9;
+    font-size: 10px;
+    font-weight: 500;
+}
+
+/* Tablet */
+
+@media (max-width: 768px) {
+    .hurry-deals-heading {
+        padding: 17px;
+        gap: 12px;
+    }
+
+    .hurry-deals-title h1 {
+        font-size: 20px;
+    }
+
+    .countdown-box {
+        width: 58px;
+        min-height: 59px;
+    }
+
+    .countdown-number {
+        font-size: 22px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .hurry-deals-heading {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 16px;
+        padding: 15px;
+    }
+
+    .hurry-deals-title {
+        gap: 9px;
+    }
+
+    .hurry-alarm-icon {
+        width: 36px;
+        height: 36px;
+    }
+
+    .hurry-alarm-icon svg {
+        width: 23px;
+        height: 23px;
+    }
+
+    .hurry-deals-title h1 {
+        font-size: 19px;
+    }
+
+    .hurry-deals-intro p {
+        margin-left: 45px;
+        font-size: 12px;
+    }
+
+    .hurry-countdown {
+        justify-content: flex-start;
+        gap: 10px;
+    }
+
+    .countdown-box {
+        width: 65px;
+        min-height: 58px;
+    }
+
+    .countdown-number {
+        font-size: 22px;
+    }
+}
+
+
+/* =========================================
+   HURRY DEALS - COMMON SECTION
+========================================= */
+
+.hurry-deals-section {
+    width: 100%;
+    margin:0 auto;
+
+        background: #e0ecc9;
+    border: 1px solid #eee9e3;
+    border-radius: 0px;
+    box-shadow: 0 3px 12px rgba(38, 50, 56, 0.045);
+
+    overflow: hidden;
+}
+
+/* Heading inside common section */
+
+.hurry-deals-heading {
+    margin: 0;
+    padding: 20px 24px;
+
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #eee9e3;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+/* Products inside common section */
+
+.hurry-deals-section .todays-deals-grid {
+    padding: 20px 24px 24px;
+}
+
+
+/* Prevent horizontal overflow on Today's Deals page */
+
+.todays-deals-page {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    overflow-x: clip;
+}
+
+.hurry-deals-section {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.todays-deals-grid {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.todays-deals-grid>* {
+    min-width: 0;
+}
+
+
+.hurry-alarm-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    width: 48px;
+    height: 48px;
+
+    color: #176b38;
+    background: transparent;
+    border-radius: 0;
+}
+
+.hurry-alarm-icon svg {
+    width: 46px;
+    height: 46px;
+}
+
+/* TODAY'S DEALS HERO BANNER */
+
+.todays-deals-banner {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 0px;
+    box-sizing: border-box;
+}
+
+.todays-deals-banner img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* =========================================
+   TODAY'S DEALS - SKELETON LOADING
+========================================= */
+
+.skeleton-grid {
+    pointer-events: none;
+}
+
+.deal-skeleton-card {
+    min-width: 0;
+    padding: 12px;
+    background: #ffffff;
+    border: 1px solid #e8e8e8;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.skeleton-image {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    margin-bottom: 14px;
+    border-radius: 8px;
+    background: #e5e7eb;
+}
+
+.skeleton-line {
+    display: block;
+    width: 90%;
+    height: 12px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    background: #e5e7eb;
+}
+
+.skeleton-line.short {
+    width: 60%;
+}
+
+.skeleton-line.price {
+    width: 40%;
+    height: 16px;
+    margin-top: 14px;
+}
+
+.skeleton-button {
+    width: 100%;
+    height: 36px;
+    margin-top: 12px;
+    border-radius: 6px;
+    background: #e5e7eb;
+}
+
+/* COUNTDOWN SKELETON */
+
+.skeleton-countdown {
+    background: #e5e7eb;
+}
+
+.skeleton-countdown .skeleton-line {
+    width: 65%;
+    height: 18px;
+    background: #d1d5db;
+}
+
+.skeleton-countdown .skeleton-line.small {
+    width: 45%;
+    height: 9px;
+}
+
+/* SHIMMER ANIMATION */
+
+.skeleton-image,
+.skeleton-line,
+.skeleton-button,
+.skeleton-countdown {
+    background: linear-gradient(90deg,
+            #e5e7eb 25%,
+            #f5f6f7 50%,
+            #e5e7eb 75%);
+    background-size: 200% 100%;
+    animation: dealSkeletonShimmer 1.5s infinite linear;
+}
+
+@keyframes dealSkeletonShimmer {
+    from {
+        background-position: 100% 0;
+    }
+
+    to {
+        background-position: -100% 0;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .skeleton-image,
+    .skeleton-line,
+    .skeleton-button,
+    .skeleton-countdown {
+        animation: none;
+    }
+}

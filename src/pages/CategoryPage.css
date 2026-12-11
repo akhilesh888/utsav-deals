@@ -1,0 +1,140 @@
+/* =====================================
+   CATEGORY PAGE
+===================================== */
+
+.category-page {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 20px 24px;
+    box-sizing: border-box;
+}
+
+/* =====================================
+   CATEGORY BANNER
+===================================== */
+
+.category-header {
+    width: 100%;
+    min-height: 190px;
+    display: grid;
+    grid-template-columns: 40% 60%;
+    align-items: center;
+    overflow: hidden;
+    background: #f1f6ee;
+    border: 1px solid #e5eee2;
+    border-radius: 16px;
+    box-sizing: border-box;
+}
+
+/* Banner Text */
+
+.category-banner-content {
+    padding: 20px 28px;
+    box-sizing: border-box;
+}
+
+.category-breadcrumb {
+    margin: 0 0 12px;
+    color: #718071;
+    font-size: 12px;
+}
+
+.category-breadcrumb span {
+    color: #176b3b;
+    font-weight: 600;
+}
+
+.category-banner-content h1 {
+    margin: 0 0 10px;
+    color: #244832;
+    font-family: "Poppins", sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.category-description {
+    max-width: 430px;
+    margin: 0;
+    color: #526b58;
+    font-size: 14px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+/* Banner Image */
+
+.category-banner-image {
+    width: 100%;
+    height: 190px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 16px;
+    box-sizing: border-box;
+}
+
+.category-banner-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+}
+
+/* =====================================
+   CATEGORY PRODUCTS
+===================================== */
+
+.category-products {
+    width: 100%;
+    margin-top: 30px;
+}
+
+.category-products h2 {
+    margin: 0 0 20px;
+    color: #244832;
+    font-size: 23px;
+    font-weight: 700;
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 650px) {
+    .category-page {
+        padding: 14px;
+    }
+
+    .category-header {
+        grid-template-columns: 1fr;
+    }
+
+    .category-banner-content {
+        padding: 20px;
+    }
+
+    .category-banner-content h1 {
+        font-size: 24px;
+    }
+
+    .category-description {
+        font-size: 13px;
+    }
+
+    .category-banner-image {
+        height: 160px;
+        padding: 8px 12px;
+    }
+
+    .category-products {
+        margin-top: 22px;
+    }
+
+    .category-products h2 {
+        font-size: 20px;
+        margin-bottom: 16px;
+    }
+}

@@ -1,0 +1,269 @@
+.best-sellers-page {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    overflow-x: clip;
+}
+
+.best-sellers-banner {
+    width: 100%;
+    max-width: 100%;
+    margin: 10px 0 25px;
+    overflow: hidden;
+    border-radius: 14px;
+    box-sizing: border-box;
+}
+
+.best-sellers-banner img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+
+
+
+.best-sellers-products {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px 30px;
+    box-sizing: border-box;
+}
+
+.best-sellers-heading {
+    margin: 0 0 20px;
+}
+
+.best-sellers-heading h1 {
+    margin: 0;
+    color: #176b38;
+    font-size: 25px;
+    font-weight: 750;
+}
+
+.best-sellers-heading p {
+    margin: 0px 0 0;
+    color: #727b76;
+    font-size: 13px;
+}
+
+.best-sellers-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.best-sellers-grid>* {
+    min-width: 0;
+}
+
+@media (max-width: 900px) {
+    .best-sellers-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .best-sellers-products {
+        padding: 0 10px 20px;
+    }
+
+    .best-sellers-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+}
+
+
+/* BEST SELLERS HEADING */
+
+.best-sellers-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    width: 100%;
+    min-height: 125px;
+    margin-bottom: 22px;
+    padding: 18px 24px;
+    box-sizing: border-box;
+    background: #f8f5e9;
+    border: 1px solid #e9e2ce;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.best-sellers-heading-content {
+    min-width: 0;
+}
+
+.best-sellers-title-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.best-sellers-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    background: #e5f0df;
+    border-radius: 10px;
+    font-size: 25px;
+}
+
+.best-sellers-heading h1 {
+    margin: 0;
+    color: #176b38;
+    font-size: 25px;
+    font-weight: 750;
+}
+
+.best-sellers-heading p {
+    margin: 7px 0 0 56px;
+    color: #77766c;
+    font-size: 13px;
+    font-style: italic;
+}
+
+/* BIHAR-INSPIRED DECORATION */
+
+.bihar-art {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    flex-shrink: 0;
+    min-width: 230px;
+    color: #a65b32;
+}
+
+.bihar-art-text {
+    padding: 7px 12px;
+    border: 1px solid #c58a53;
+    border-radius: 50%;
+    color: #176b38;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.bihar-art-symbol {
+    font-size: 29px;
+    color: #bd7540;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .best-sellers-heading {
+        min-height: auto;
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .best-sellers-heading h1 {
+        font-size: 19px;
+    }
+
+    .best-sellers-heading p {
+        margin-left: 0;
+        font-size: 12px;
+    }
+
+    .bihar-art {
+        min-width: auto;
+        gap: 5px;
+    }
+
+    .bihar-art-text {
+        display: none;
+    }
+
+    .bihar-art-symbol {
+        font-size: 20px;
+    }
+}
+
+/* ONE COMMON CONTAINER FOR HEADING AND PRODUCTS */
+
+.best-sellers-products {
+    background: #e0ecc9;
+    border: 1px solid #eee9e3;
+    box-sizing: border-box;
+    padding: 0;
+}
+
+/* HEADING */
+
+.best-sellers-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0;
+    padding: 22px 24px;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #eee9e3;
+    border-radius: 0;
+    box-shadow: none;
+    min-height: auto;
+}
+
+.best-sellers-title-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.best-sellers-icon {
+    background: transparent;
+    border-radius: 0;
+    width: auto;
+    height: auto;
+    font-size: 30px;
+}
+
+.best-sellers-heading h1 {
+    margin: 0;
+}
+
+.best-sellers-heading p {
+    margin: 0;
+    font-style: italic;
+}
+
+/* PRODUCTS */
+
+.best-sellers-grid {
+    padding: 20px 24px 24px;
+}
+
+@media (max-width: 600px) {
+    .best-sellers-heading {
+        padding: 16px 12px;
+    }
+
+    .best-sellers-title-row {
+        gap: 7px;
+    }
+
+    .best-sellers-heading h1 {
+        font-size: 19px;
+    }
+
+    .best-sellers-heading p {
+        font-size: 12px;
+    }
+
+    .best-sellers-grid {
+        padding: 14px 10px 18px;
+    }
+}

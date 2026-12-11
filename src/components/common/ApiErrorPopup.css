@@ -1,0 +1,118 @@
+.api-error-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 11000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.55);
+    backdrop-filter: blur(3px);
+}
+
+.api-error-modal {
+    width: 100%;
+    max-width: 420px;
+    padding: 35px 28px;
+    border-radius: 16px;
+    background: #ffffff;
+    text-align: center;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.2);
+    animation: apiErrorAppear 0.25s ease;
+}
+
+.api-error-icon {
+    width: 58px;
+    height: 58px;
+    margin: 0 auto 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: #fde8e7;
+    color: #d92d20;
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.api-error-modal h2 {
+    margin: 0 0 12px;
+    color: #222222;
+    font-size: 23px;
+}
+
+.api-error-modal p {
+    margin: 0 0 16px;
+    color: #666666;
+    font-size: 15px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.api-error-code {
+    display: inline-block;
+    margin-bottom: 22px;
+    padding: 8px 14px;
+    border-radius: 7px;
+    background: #fff3cd;
+    color: #856404;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.api-error-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.api-error-actions button {
+    width: 100%;
+    padding: 13px 18px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.api-error-retry {
+    background: #d92d20;
+    color: #ffffff;
+}
+
+.api-error-retry:hover {
+    background: #b42318;
+}
+
+.api-error-close {
+    background: #eeeeee;
+    color: #333333;
+}
+
+.api-error-close:hover {
+    background: #dddddd;
+}
+
+@keyframes apiErrorAppear {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 480px) {
+    .api-error-modal {
+        padding: 28px 20px;
+    }
+
+    .api-error-modal h2 {
+        font-size: 21px;
+    }
+}

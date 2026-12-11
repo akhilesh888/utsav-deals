@@ -1,0 +1,879 @@
+/* ==========================================
+   UTSAVDEALS - ORDER CONFIRMATION
+   Clean consolidated stylesheet
+========================================== */
+
+.order-confirmation-page {
+    padding-bottom: 40px;
+    background: #F7F5EF;
+    box-sizing: border-box;
+}
+
+/* ==========================================
+   1. SUCCESS HERO
+========================================== */
+
+.oc-hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    min-height: 290px;
+    margin-bottom: 18px;
+    padding: 18px 25px;
+    background:
+        radial-gradient(circle at 12% 25%, #ffe7a6 2px, transparent 3px),
+        radial-gradient(circle at 90% 30%, #ffd77a 2px, transparent 3px),
+        linear-gradient(110deg, #fff7df, #fffdf5);
+    box-sizing: border-box;
+}
+
+.oc-hero-visual {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    min-height: 250px;
+}
+
+.oc-hero-visual img {
+    display: block;
+    width: 100%;
+    max-width: 420px;
+    max-height: 270px;
+    height: auto;
+    object-fit: contain;
+}
+
+.oc-hero-content {
+    min-width: 0;
+}
+
+.oc-hero-label {
+    display: block;
+    width: fit-content;
+    margin: 0 auto 10px;
+    padding: 5px 10px;
+    color: #176b3b;
+    background: #e7f0e8;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.oc-hero-content h1 {
+    margin: 0 0 8px;
+    color: #176b3b;
+    font-size: clamp(23px, 2.5vw, 30px);
+    line-height: 1.25;
+    letter-spacing: -0.5px;
+    text-align: center;
+}
+
+.oc-hero-content h1 span {
+    display: block;
+    color: #14552c;
+    font-size: 1.15em;
+}
+
+.oc-hero-content>p {
+    margin: 0 0 13px;
+    color: #303b30;
+    font-size: 12px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* ==========================================
+   2. ORDER ID AND DATE BOX
+========================================== */
+
+.oc-order-number {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+        "info button"
+        "date date";
+    align-items: center;
+    gap: 7px 12px;
+    width: 100%;
+    max-width: 410px;
+    margin: 0 auto;
+    padding: 9px 12px;
+    background: #e7f0d9;
+    border: 1px solid #d8e6c8;
+    border-radius: 9px;
+    box-sizing: border-box;
+}
+
+.oc-order-id-info {
+    grid-area: info;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+    min-width: 0;
+}
+
+.oc-order-label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #456044;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.oc-order-label>span:first-child {
+    font-size: 18px;
+    line-height: 1;
+}
+
+/* ID icon and number side by side */
+
+.oc-order-id-value {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    min-width: 0;
+}
+
+.oc-order-id-value .oc-id-icon {
+    flex: 0 0 auto;
+    color: #176b3b;
+    font-size: 19px;
+    line-height: 1;
+}
+
+.oc-order-id-value strong {
+    color: #174b2c;
+    font-size: 16px;
+    line-height: 1.3;
+    overflow-wrap: anywhere;
+}
+
+.oc-order-number>button {
+    grid-area: button;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 8px 12px;
+    color: #176b3b;
+    background: #fff;
+    border: 1px solid #176b3b;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.oc-order-number>button span {
+    font-size: 17px;
+    line-height: 1;
+}
+
+/* Calendar and date on the same line */
+
+.oc-order-number .oc-hero-date {
+    grid-area: date;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 8px;
+    width: 100%;
+    margin: 0;
+    padding-top: 7px;
+    border-top: 1px solid #cbdcbd;
+    color: #455b43;
+    font-size: 12px;
+    line-height: 1.5;
+    text-align: left;
+}
+
+.oc-order-number .oc-hero-date>span:first-child {
+    display: inline-flex;
+    flex: 0 0 21px;
+    align-items: center;
+    justify-content: center;
+    width: 21px;
+    height: 21px;
+    color: #176b3b;
+    font-size: 21px;
+    line-height: 1;
+}
+
+/* ==========================================
+   3. ORDER STATUS TIMELINE
+========================================== */
+
+.oc-timeline-card {
+    padding: 20px 24px;
+    margin-bottom: 22px;
+    background: #fff;
+    border: 1px solid #e5ebe5;
+    border-radius: 13px;
+    box-sizing: border-box;
+}
+
+.oc-timeline-heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    width: fit-content;
+    margin: 0 auto 25px;
+    padding: 7px 20px;
+    color: #fff;
+    background: #176b3b;
+    border-radius: 30px;
+}
+
+.oc-timeline-heading h2 {
+    margin: 0;
+    color: #fff;
+    font-size: 15px;
+}
+
+.oc-timeline {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+    text-align: center;
+}
+
+.oc-timeline::before {
+    position: absolute;
+    top: 18px;
+    left: 12.5%;
+    right: 12.5%;
+    height: 2px;
+    background: #d8ddd9;
+    content: "";
+}
+
+.oc-timeline-step {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+    min-width: 0;
+}
+
+.oc-timeline-circle {
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    color: #fff;
+    background: #aeb5b0;
+    border: 3px solid #fff;
+    border-radius: 50%;
+    box-sizing: border-box;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.oc-timeline-step.completed .oc-timeline-circle {
+    background: #176b3b;
+}
+
+.oc-timeline-step strong {
+    color: #263d2d;
+    font-size: 12px;
+}
+
+.oc-timeline-step>span {
+    color: #777;
+    font-size: 10px;
+    line-height: 1.4;
+}
+
+.oc-timeline-step small {
+    color: #176b3b;
+    font-size: 10px;
+    font-weight: 800;
+}
+
+.oc-timeline-step.current strong {
+    color: #176b3b;
+}
+
+.oc-cancelled-message {
+    margin-bottom: 18px;
+    padding: 10px 14px;
+    color: #a12626;
+    background: #fff0f0;
+    border: 1px solid #f1cccc;
+    border-radius: 8px;
+    font-size: 13px;
+    text-align: center;
+}
+
+/* ==========================================
+   4. ORDER ITEMS AND PRICE DETAILS
+========================================== */
+
+.oc-order-details {
+    display: grid;
+    grid-template-columns: minmax(0, 1.65fr) minmax(260px, 0.85fr);
+    gap: 12px;
+    margin-bottom: 22px;
+    align-items: stretch;
+}
+
+.oc-products-card,
+.oc-price-card {
+    min-width: 0;
+    padding: 0;
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid #e5ebe5;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+/* Green title bars */
+
+.oc-products-card .oc-section-heading,
+.oc-price-card>h2 {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-height: 40px;
+    margin: 0;
+    padding: 9px 14px;
+    color: #fff;
+    background: #176b3b;
+    box-sizing: border-box;
+}
+
+.oc-products-card .oc-section-heading h2,
+.oc-price-card>h2 {
+    color: #fff;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.oc-products-card .oc-section-heading>span {
+    margin-left: auto;
+    padding: 3px 8px;
+    color: #176b3b;
+    background: #fff;
+    border-radius: 15px;
+    font-size: 10px;
+}
+
+/* Product rows */
+
+.oc-product-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0 12px;
+    padding: 11px 0;
+    border-bottom: 1px solid #edf0eb;
+}
+
+.oc-product-row:last-child {
+    border-bottom: 0;
+}
+
+.oc-product-image {
+    flex: 0 0 55px;
+    width: 55px;
+    height: 55px;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    background: #f7f5ef;
+    border-radius: 7px;
+    font-size: 24px;
+}
+
+.oc-product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.oc-product-info {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.oc-product-info strong {
+    color: #263d2d;
+    font-size: 12px;
+}
+
+.oc-product-info span,
+.oc-product-info small {
+    color: #777;
+    font-size: 10px;
+}
+
+.oc-product-price {
+    color: #263d2d;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+/* Price summary */
+
+.oc-price-card>h2 {
+    margin-bottom: 0;
+}
+
+.oc-price-card>.oc-price-line,
+.oc-price-card>.oc-price-total,
+.oc-price-card>.oc-price-note {
+    margin-left: 12px;
+    margin-right: 12px;
+}
+
+.oc-price-line,
+.oc-price-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 0;
+    color: #333;
+    font-size: 12px;
+    border-bottom: 1px solid #edf0eb;
+}
+
+.oc-price-line strong {
+    color: #263d2d;
+}
+
+.oc-price-total {
+    margin-top: 8px;
+    margin-bottom: 10px;
+    padding: 10px;
+    color: #194b2c;
+    background: #e7f0d9;
+    border: 0;
+    border-radius: 8px;
+    font-weight: 700;
+}
+
+.oc-price-total strong {
+    color: #176b3b;
+    font-size: 19px;
+}
+
+.oc-price-note {
+    margin-top: 10px;
+    margin-bottom: 12px;
+    color: #888;
+    font-size: 10px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+/* ==========================================
+   5. DELIVERY ADDRESS AND PAYMENT
+========================================== */
+
+.oc-delivery-payment {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.oc-info-card {
+    position: relative;
+    min-width: 0;
+    min-height: 110px;
+    padding: 13px;
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid #e5ebe5;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+.oc-info-card .oc-section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 8px;
+    margin: 0 0 8px;
+    padding: 0;
+    border: 0;
+}
+
+.oc-info-card .oc-section-heading h2 {
+    color: #176b3b;
+    font-size: 13px;
+}
+
+.oc-info-card .oc-section-heading>span {
+    padding: 0;
+    color: #176b3b;
+    background: transparent;
+    font-size: 17px;
+}
+
+.oc-address-content {
+    position: relative;
+    z-index: 1;
+    padding-top: 2px;
+    color: #303b30;
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+.oc-address-content strong {
+    display: block;
+    margin-bottom: 3px;
+    color: #194b2c;
+    font-size: 11px;
+}
+
+.oc-address-content p {
+    margin: 2px 0;
+    overflow-wrap: anywhere;
+}
+.oc-payment-content {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    padding-top: 5px;
+}
+
+.oc-payment-content div {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+    padding: 10px 0;
+    border-bottom: 1px solid #edf0eb;
+}
+
+.oc-payment-content div:last-child {
+    border-bottom: 0;
+}
+
+.oc-payment-content span {
+    color: #788078;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+}
+
+.oc-payment-content strong {
+    color: #194b2c;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.oc-payment-content div:last-child strong {
+    color: #176b3b;
+}
+/* ==========================================
+   6. ACTION BUTTONS
+========================================== */
+
+.oc-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin: 18px 0 30px;
+}
+
+.oc-actions a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 165px;
+    padding: 11px 18px;
+    color: #fff;
+    background: #176b3b;
+    border: 1px solid #176b3b;
+    border-radius: 9px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+    transition: background 0.2s ease;
+}
+
+.oc-actions a:last-child {
+    color: #176b3b;
+    background: #fff;
+}
+
+.oc-actions a:hover {
+    color: #fff;
+    background: #f28c18;
+    border-color: #f28c18;
+}
+
+/* ==========================================
+   7. TABLET
+========================================== */
+
+@media (max-width: 700px) {
+
+    .oc-order-details,
+    .oc-delivery-payment {
+        grid-template-columns: 1fr;
+    }
+
+    .oc-hero {
+        gap: 12px;
+        padding: 16px;
+    }
+
+    .oc-hero-visual img {
+        max-width: 340px;
+    }
+}
+
+/* ==========================================
+   8. MOBILE
+========================================== */
+
+@media (max-width: 650px) {
+    .oc-hero {
+        grid-template-columns: 1fr;
+        gap: 8px;
+        padding: 16px 12px;
+    }
+
+    .oc-hero-visual {
+        min-height: 190px;
+    }
+
+    .oc-hero-visual img {
+        max-height: 205px;
+    }
+
+    .oc-hero-content {
+        text-align: center;
+    }
+
+    .oc-order-number {
+        max-width: 100%;
+    }
+
+    .oc-timeline-card {
+        padding: 17px 10px;
+    }
+
+    .oc-timeline {
+        gap: 3px;
+    }
+
+    .oc-timeline-circle {
+        width: 33px;
+        height: 33px;
+        font-size: 15px;
+    }
+
+    .oc-timeline::before {
+        top: 15px;
+    }
+
+    .oc-timeline-step strong {
+        font-size: 10px;
+    }
+
+    .oc-timeline-step>span,
+    .oc-timeline-step small {
+        font-size: 9px;
+        overflow-wrap: anywhere;
+    }
+}
+
+@media (max-width: 500px) {
+    .oc-actions {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .oc-actions a {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+@media (max-width: 400px) {
+    .oc-order-id-value strong {
+        font-size: 13px;
+    }
+
+    .oc-order-number>button {
+        padding: 7px 9px;
+        font-size: 11px;
+    }
+
+    .oc-order-number .oc-hero-date {
+        font-size: 10px;
+    }
+
+    .oc-product-row {
+        gap: 8px;
+    }
+
+    .oc-product-image {
+        flex-basis: 48px;
+        width: 48px;
+        height: 48px;
+    }
+
+    .oc-product-info strong,
+    .oc-product-price {
+        font-size: 11px;
+    }
+}
+/* ==========================================
+   ACTION BUTTONS - WHITE CONTAINER
+========================================== */
+
+.oc-actions-card {
+    width: 100%;
+    padding: 18px;
+    margin: 20px 0 30px;
+    background: #fff;
+    border: 1px solid #e5ebe5;
+    border-radius: 12px;
+    box-sizing: border-box;
+}
+
+.oc-actions-card .oc-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin: 15px 0 10px;
+}
+
+.oc-actions a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-width: 190px;
+    padding: 13px 18px;
+    color: #fff;
+    background: #176b3b;
+    border: 1px solid #176b3b;
+    border-radius: 9px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    transition: all 0.2s ease;
+}
+
+.oc-actions a:last-child {
+    color: #176b3b;
+    background: #fff;
+}
+
+.oc-action-icon {
+    font-size: 17px;
+    line-height: 1;
+}
+
+.oc-action-arrow {
+    font-size: 19px;
+    line-height: 1;
+    transition: transform 0.2s ease;
+}
+
+.oc-actions a:hover {
+    color: #fff;
+    background: #f28c18;
+    border-color: #f28c18;
+    transform: translateY(-2px);
+}
+
+.oc-actions a:hover .oc-action-arrow {
+    transform: translateX(4px);
+}
+
+@media (max-width: 500px) {
+    .oc-actions-card {
+        padding: 14px;
+    }
+
+    .oc-actions {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .oc-actions a {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+/* Payment Status */
+
+.oc-payment-content .payment-pending {
+    color: #b7791f;
+    background: #fff4df;
+    padding: 5px 10px;
+    border-radius: 6px;
+    display: inline-block;
+    font-size: 12px;
+    width: fit-content;
+}
+
+/* WhatsApp Order Button */
+.oc-whatsapp-action {
+    display: flex;
+    justify-content: center;
+    margin: 25px 0;
+}
+
+.oc-whatsapp-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    max-width: 380px;
+    padding: 15px 5px 15px  5px;
+    border: none;
+    border-radius: 10px;
+    background: #25d366;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.oc-whatsapp-button:hover {
+    background: #1da851;
+    transform: translateY(-2px);
+}
+
+.oc-whatsapp-button span {
+    font-size: 21px;
+}
+
+@media (max-width: 480px) {
+    .oc-whatsapp-button {
+        max-width: 100%;
+        font-size: 14px;
+        padding: 14px 16px;
+    }
+}

@@ -1,0 +1,63 @@
+.top-bar {
+    width: 100%;
+    min-height: 36px;
+    background: linear-gradient(90deg, #075c25, #06491e);
+    color: #ffffff;
+}
+
+.top-bar-container {
+    max-width: 1200px;
+    min-height: 36px;
+    margin: 0 auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.top-bar-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.top-bar-item svg {
+    width: 17px;
+    height: 17px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+@media (max-width: 600px) {
+    .top-bar-container {
+        justify-content: center;
+        padding: 0 10px;
+    }
+
+    .top-bar-item {
+        display: none;
+    }
+
+    .top-bar-item:first-child {
+        display: flex;
+        font-size: 10px;
+    }
+}
+.top-bar-item svg {
+    width: 17px;
+    height: 17px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}

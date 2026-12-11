@@ -1,0 +1,44 @@
+/* Common page layout for UtsavDeals */
+
+.page-layout {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0 0 40px;
+    background: #F7F5EF;
+    box-sizing: border-box;
+}
+
+.page-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+/* Consistent spacing below page banners */
+.page-content {
+    width: 100%;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+@media (max-width: 600px) {
+    .page-container {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+}
+
+/* Page spacing when banner is hidden */
+
+.page-layout.no-banner {
+    padding-top: 25px;
+}
+
+@media (max-width: 600px) {
+    .page-layout.no-banner {
+        padding-top: 16px;
+    }
+}

@@ -1,0 +1,77 @@
+.admin-login {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 16px;
+    background: #f7f7f7;
+}
+
+.admin-login h1 {
+    font-size: 26px;
+    color: #222;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.admin-login form {
+    width: 100%;
+    max-width: 400px;
+    padding: 30px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+}
+
+.admin-login form>div {
+    margin-bottom: 18px;
+}
+
+.admin-login label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: 600;
+    color: #333;
+}
+
+.admin-login input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+.admin-login input:focus {
+    outline: none;
+    border-color: #e67e22;
+}
+
+.admin-login button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 6px;
+    background: #e67e22;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.admin-login button:hover {
+    background: #cf6d17;
+}
+
+.admin-login button:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.admin-login [role="alert"] {
+    color: #d32f2f;
+    font-size: 14px;
+    margin-bottom: 15px;
+}

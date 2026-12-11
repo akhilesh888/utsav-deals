@@ -1,0 +1,20 @@
+﻿{
+  "rewrites": [
+    {
+      "source": "/wc-api/:path*",
+      "destination": "https://your-wordpress-domain.com*"
+    },
+    {
+      "source": "/ud-api/:path*",
+      "destination": "https://your-wordpress-domain.com*"
+    },
+    {
+      "source": "/wp-api/:path*",
+      "destination": "https://your-wordpress-domain.com*"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}

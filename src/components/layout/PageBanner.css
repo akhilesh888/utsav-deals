@@ -1,0 +1,121 @@
+/* Reusable Feature Page Banner */
+
+.page-banner {
+    width: 100%;
+    min-height: 180px;
+    padding: 25px 30px;
+    margin: 0 0 30px;
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.page-banner-content {
+    width: 100%;
+    text-align: left;
+}
+
+.page-banner-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 6px 13px;
+    margin-bottom: 12px;
+    background: #f28c28;
+    color: #ffffff;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.page-banner-content h1 {
+    margin: 0 0 8px;
+    color: #ffffff;
+    font-size: 32px;
+    font-weight: 750;
+}
+
+.page-banner-content p {
+    margin: 0;
+    color: #ffffff;
+    font-size: 15px;
+}
+
+.page-banner-extra {
+    margin-top: 18px;
+}
+
+/* Mobile */
+@media (max-width: 650px) {
+    .page-banner {
+        min-height: 145px;
+        padding: 20px 17px;
+        background-position: 65% center;
+    }
+
+    .page-banner-content h1 {
+        font-size: 23px;
+    }
+
+    .page-banner-content p {
+        max-width: 270px;
+        font-size: 13px;
+    }
+}
+
+/* Banner Progress Indicator */
+.page-banner-extra {
+    display: flex;
+    align-items: center;
+    margin-top: 18px;
+}
+
+.page-banner-extra .checkout-progress {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 0;
+    color: #ffd34f;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: left;
+}
+
+.page-banner-extra .checkout-progress-step {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: #ffd34f;
+    line-height: 1;
+}
+
+.page-banner-extra .checkout-progress-step svg {
+    width: 17px;
+    height: 17px;
+    min-width: 17px;
+    max-width: 17px;
+    fill: none;
+    stroke: #ffd34f;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    flex-shrink: 0;
+}
+
+.page-banner-extra .checkout-progress-arrow {
+    color: #ffd34f;
+    font-size: 16px;
+    line-height: 1;
+}
+
+@media (max-width: 650px) {
+    .page-banner-extra .checkout-progress {
+        gap: 7px;
+        font-size: 11px;
+    }
+}

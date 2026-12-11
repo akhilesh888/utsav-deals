@@ -1,0 +1,2 @@
+
+export const WHATSAPP_NUMBER = "919599503510";
